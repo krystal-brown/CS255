@@ -1,69 +1,78 @@
-# **CS255 – DriverPass Project & Python Script Collection**
+# CS255 System Analysis and Design
 
-This repository contains my completed work for **CS255: System Analysis and Design**, including the DriverPass project documentation, UML diagrams, and a collection of Python scripts demonstrating foundational programming concepts.
+## DriverPass System Design Project
 
----
+### Overview
 
-## **Repository Contents**
+The DriverPass project was developed as part of CS255 at Southern New Hampshire University.
 
-### **DriverPass Project Documentation**
-- **CS255_Business_Requirement_Document.docx**
-- **CS255_System_Design_Document.docx**
-- **UML/DriverPass_UML.docx**
-- **UML/UML_Use_Case_Diagram.docx**
+The goal of this project was to analyze business requirements and design a web-based scheduling and training system for a driving education company. The system supports student registration, lesson scheduling, instructor management, practice testing, and administrative functions.
 
-### **SourceCode – Python Scripts**
-- **menu_app.py** – Menu‑driven program with user interaction
-- **calculator.py** – Basic calculator supporting +, -, *, /
-- **file_reader.py** – Reads and displays text file contents
-- **grade_converter.py** – Converts numeric scores into letter grades
+### Project Objectives
 
----
+- Analyze client requirements
+- Identify functional and non-functional requirements
+- Design a scalable system architecture
+- Create UML diagrams to model system behavior and structure
+- Develop a system design that aligns with stakeholder needs
 
-## **DriverPass Project Summary**
+### Repository Structure
 
-DriverPass is a scheduling and training system designed to help students prepare for their driving exam.
+```text
+docs
+├── Business Requirements Document
+├── System Design Document
+└── Supporting Documentation
 
-The project includes:
+uml
+├── Use Case Diagram
+├── Class Diagram
+├── Activity Diagram
+└── Sequence Diagram
+```
 
-- **Business requirements**
-- **System architecture**
-- **System design considerations**
-- **Scheduling workflows**
-- **Security and data considerations**
+### Project Artifacts
 
----
+#### Business Requirements Document
 
-## **UML Diagrams**
+The Business Requirements Document identifies stakeholder needs, business objectives, functional requirements, non-functional requirements, assumptions, and system constraints.
 
-The UML Class Diagram and Use Case Diagram are located in the **UML/** folder. They illustrate:
+#### System Design Document
 
-- **System actors:** Student, Instructor, Admin
-- **Core system functions:** scheduling, managing users, updating availability
-- **Class relationships:** Appointment, Schedule, Instructor ownership, Admin management
+The System Design Document translates business requirements into a technical design and includes architecture decisions, system components, hardware requirements, software requirements, and infrastructure considerations.
 
----
+#### UML Diagrams
 
-## **Python Script Summary**
+The UML diagrams provide visual representations of:
 
-These Python programs demonstrate foundational programming skills:
+- User interactions
+- System workflows
+- Class relationships
+- Object interactions
+- System behavior
 
-- **User input handling**
-- **Arithmetic operations**
-- **File I/O**
-- **Conditional logic**
-- **Modular function design**
+### Skills Demonstrated
 
----
+- Requirements Analysis
+- Systems Analysis and Design
+- UML Modeling
+- Software Architecture
+- Technical Documentation
+- Stakeholder Analysis
+- Business Process Modeling
 
-## **Course Context**
+### Learning Outcomes
 
-All materials in this repository were created as part of the **CS255 coursework at SNHU**, showcasing both system design documentation and practical programming exercises.
+This project strengthened my understanding of:
 
-## **Author**
+- Gathering and documenting requirements
+- Designing software systems from business needs
+- Creating UML diagrams
+- Translating requirements into technical solutions
+- Analyzing system architecture and infrastructure needs
 
-**Krystal Brown**  
-Computer Science Major  
-Southern New Hampshire University  
-Email: krystal.brown6@snhu.conm
+## Author
 
+Krystal Brown  
+Computer Science Student  
+Southern New Hampshire University
